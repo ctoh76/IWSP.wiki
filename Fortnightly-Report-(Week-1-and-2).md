@@ -23,6 +23,15 @@ I was also introduced to the software they were using called Integrated Traffic 
 I continued with reading the codes. And I was introduced to 2 more software where one was able to see all the logs and the other to check unit testing coverage percentage and that we are required to perform unit testing for our written codes.
 I also attended the demo meeting where the testers of Siemens performed the demo of the software to our client.
 
+## Day 8:
+I reclone and rebuild the repo due to repo migration.
+I ran the simulation to test if the repo i clone is functional.
+I continued reading the code and understood everything for LUS.
+I attended a meeting where all the staff and colleagues working for the project meets and
+talk about their progress and what's next.
+
+## Day 9:
+--
 
 
 

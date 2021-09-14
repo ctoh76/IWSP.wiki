@@ -1,3 +1,3 @@
 # [Home](./)
 ## Documentation
-  - [Fortnightly Report](./Fort-Nightly Report)
+  - [Fortnightly Report](./Fortnightly Report)

@@ -1,5 +1,4 @@
-# Welcome to the CSC2002-TP-P05-REPO wiki!  
-## CSC2002-TP-P05  
+# Welcome to the IWSP wiki!   
 
 
 | Personnel                                                      | Contact   |
